@@ -4,5 +4,7 @@
 **team member:** roni molla,Manase Michael Mhando
 
 
-**#  Overview screens and flow**
-The racing car game is a arcade game that can supports multiple payers during run time. Players are able to pick individual cars they prefer to user during any race, both players compete against others all the way to the finish line. Who ever gets to the finishing line first will be declared as a winner and recognized fairly to earn a trophy. The game console will support real time records, whereby each player driving distance is recorded including the time also in order to determine which player took the shortest time to get at the finish line and be declared as game winner.  
+**Overview screens and flow**
+
+The racing car game is an arcade game with high level of graphic quality and can supports multiple players at once. Main purpose why this game exists is to allow people of all kind of age to have fun competing against one another each in a racing world and feel the vibe driving cool cars. The game design follows the actual procedures required for an individual to be driver in racing world where by individuals select preferable racing car and compete with there partners. 
+
