@@ -11,6 +11,7 @@ Sea Battle was developed by Ken Smith at APh Technological Consulting, and was r
 It is important to note that Sea Battle has no enemy AI, so without two human players, the game loses a significant amount of its entertainment value.
 
 ## Gane screen and flow
+![flowchart](https://github.com/Sharkesm/QuickSnap/blob/master/Capture%2055.PNG)
 
 
 
