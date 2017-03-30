@@ -10,7 +10,7 @@ In Sea Battle, two players form fleets of ships, and use strategy and battle tac
 Sea Battle was developed by Ken Smith at APh Technological Consulting, and was released in 1980 for the Intellivision. It was part of the Action Network series of games, and like many APh-developed titles, Sea Battle was also one of the first games released for the Intellivision console. Sears also released Sea Battle under their Tele-Games Super Video Arcade brand. In 2000, an Atari 2600 port was released as a limited edition product for collectors. On March 24th, 2010, Sea Battle was part of the first wave of games to become available in the Xbox 360 Game Room.
 It is important to note that Sea Battle has no enemy AI, so without two human players, the game loses a significant amount of its entertainment value.
 
-## Gane screen and flow
+## Game screen and flow
 ![flowchart](https://github.com/Sharkesm/QuickSnap/blob/master/Capture%2055.PNG)
 
 
